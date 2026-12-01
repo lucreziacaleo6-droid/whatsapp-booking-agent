@@ -1,0 +1,23 @@
+{
+  "name": "Fiore di Luna Hair Studio",
+  "timezone": "Europe/Rome",
+  "language_hint": "Reply in the same language the customer writes in.",
+  "slot_step_minutes": 30,
+  "min_notice_minutes": 60,
+  "max_days_ahead": 30,
+  "opening_hours": {
+    "monday": [],
+    "tuesday": [["09:00", "13:00"], ["14:30", "19:00"]],
+    "wednesday": [["09:00", "13:00"], ["14:30", "19:00"]],
+    "thursday": [["09:00", "13:00"], ["14:30", "19:00"]],
+    "friday": [["09:00", "19:00"]],
+    "saturday": [["09:00", "17:00"]],
+    "sunday": []
+  },
+  "services": [
+    {"id": "cut", "name": "Haircut", "duration_minutes": 30, "price_eur": 25},
+    {"id": "cut_blowdry", "name": "Cut and blow-dry", "duration_minutes": 60, "price_eur": 40},
+    {"id": "colour", "name": "Colour", "duration_minutes": 90, "price_eur": 65},
+    {"id": "highlights", "name": "Highlights", "duration_minutes": 120, "price_eur": 90}
+  ]
+}
